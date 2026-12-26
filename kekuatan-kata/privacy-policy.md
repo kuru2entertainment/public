@@ -55,6 +55,14 @@ Progres permainanmu disalin ke **Cloud Firestore** (layanan Google Firebase) dal
 
 Dokumen ini hanya dapat dibaca dan diubah oleh akunmu sendiri.
 
+### 2.3a Peringkat online (hanya bila masuk dengan Google)
+
+Bila kamu masuk dengan Google, aplikasi mengirim **level tertinggi yang terbuka** dan **jumlah bintang** ke daftar
+peringkat di Cloud Firestore, bersama ID akun permainan (UID acak dari Firebase) dan waktu pembaruan. Daftar ini dapat
+dilihat oleh pemain lain yang juga masuk dengan Google. **Namamu, emailmu, dan fotomu tidak pernah ditampilkan**: di
+peringkat kamu muncul dengan **nama samaran buatan permainan** (mis. "Ksatria Cerdik 4821") yang dibentuk dari ID akun.
+Pemain tidak dapat menulis teks atau mengirim pesan kepada pemain lain. Pemain tamu tidak masuk ke daftar peringkat.
+
 ### 2.4 Iklan (Google AdMob)
 
 Aplikasi menampilkan iklan interstitial (setelah mengalahkan boss dunia) dan iklan berhadiah (bila kamu memilih menonton
@@ -106,9 +114,10 @@ Kami dapat mengungkapkan data bila diwajibkan oleh hukum yang berlaku.
 - **Data di perangkat**: tersimpan sampai aplikasi dihapus atau data aplikasi dibersihkan.
 - **Akun dan progres cloud**: tersimpan selama akunmu ada. **Keluar** (logout) dari aplikasi tidak menghapus data cloud,
   sehingga progres bisa dipulihkan saat kamu masuk lagi.
-- **Menghapus akun dari dalam aplikasi**: buka **Pengaturan → Akun → HAPUS AKUN**, lalu pilih akun Googlemu untuk
+- **Menghapus akun dari dalam aplikasi**: ketuk **foto profil (Akun) di kiri atas layar utama → HAPUS AKUN**, lalu pilih akun Googlemu untuk
   memastikan. Akun permainan dan progres yang tersimpan di cloud langsung dihapus permanen. Progres yang tersimpan di
-  perangkatmu tetap ada (kamu lanjut sebagai tamu) sampai aplikasi dihapus.
+  perangkatmu tetap ada (kamu lanjut sebagai tamu) sampai aplikasi dihapus. Entri peringkatmu ikut dihapus.
+- **Peringkat**: tersimpan selama akunmu ada. Keluar akun tidak menghapus entri peringkat; menghapus akun menghapusnya.
 - **Menghapus akun tanpa aplikasi**: bila aplikasi sudah tidak terpasang, kirim permintaan ke kuru2entertainment@gmail.com dari alamat
   email akun Google yang kamu pakai, dengan subjek "Hapus akun Kekuatan Kata". Kami akan menghapus akun dan progres cloudmu dalam waktu 30 hari dan memberi tahu bila sudah selesai.
 - Kamu juga dapat mencabut akses aplikasi dari akun Googlemu di https://myaccount.google.com/permissions. Mencabut akses
